@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.tsbuildinfo
+npm-debug.log*
+
+# Uploaded salary slips shouldn't be committed, but keep the folder tracked
+uploads/*
+!uploads/.gitkeep

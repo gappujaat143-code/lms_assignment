@@ -9,6 +9,9 @@ MongoDB + Mongoose · JWT + bcrypt
 
 > **Read `WHATS_LEFT_FOR_NEXT_CLAUDE.md` first** — it documents exactly what's built, what's
 > untested, and what remains before this is submission-ready.
+>
+> This repository is also prepared for local development with the frontend and backend running
+> separately on ports 3000 and 5000.
 
 ---
 
